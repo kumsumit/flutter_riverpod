@@ -3,6 +3,7 @@ description: >
   A reactive caching and data-binding framework.
   Riverpod makes working with asynchronous code a breeze.
 version: 3.3.2
+publish_to: none
 homepage: https://riverpod.dev
 repository: https://github.com/rrousselGit/riverpod
 issue_tracker: https://github.com/rrousselGit/riverpod/issues
@@ -27,7 +28,8 @@ dependencies:
   flutter_test:
     sdk: flutter
   meta: ^1.18.3
-  riverpod: 3.3.2
+  riverpod:
+    git: https://github.com/kumsumit/riverpod.git
   state_notifier: ">=1.0.0 <2.0.0"
 
 dev_dependencies:
